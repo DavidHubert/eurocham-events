@@ -1,41 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "date_display": "Tue, Dec 1, 2026",
-    "title": "Global Business Outlook 2027",
-    "excerpt": "6 PM. Economic outlook after the US midterms, with Germany Trade & Invest and Open Austria.",
-    "chamber": "GABA",
-    "url": "https://members.gaba-network.org/norcal-events",
-    "source": "Manual"
-  },
-  {
-    "date": "2026-12-02",
-    "date_display": "Wed, Dec 2, 2026",
-    "title": "Holiday Sparkle San Francisco",
-    "excerpt": "Gala and evenings Lycée Français de San Francisco · San Francisco Join us for a glamorous year-end celebration of French American elegance, fine flavors, and",
-    "chamber": "FACC",
-    "url": "https://www.facccalifornia.com/events/events-calendar/e/event/holiday-sparkle-san-francisco.html",
-    "source": "Website"
-  },
-  {
-    "date": "2026-12-03",
-    "date_display": "Thu, Dec 3, 2026",
-    "title": "INBA Christmas Party",
-    "excerpt": "",
-    "chamber": "INBA",
-    "url": "https://luma.com/6ke03uwd",
-    "source": "Website"
-  },
-  {
-    "date": "2026-12-06",
-    "date_display": "Sun, Dec 6, 2026",
-    "title": "Glögg Mingle",
-    "excerpt": "",
-    "chamber": "SACC-SF/SV",
-    "url": "https://luma.com/gfdzzt0b",
-    "source": "Website"
-  },
-  {
     "date": "2026-12-07",
     "date_display": "Mon, Dec 7, 2026",
     "title": "Young Slovak PRO: Virtual Mentorship Program Launch",
@@ -72,15 +36,6 @@
     "source": "Website"
   },
   {
-    "date": "2026-12-11",
-    "date_display": "Fri, Dec 11, 2026",
-    "title": "BABC 63rd Annual Christmas Luncheon",
-    "excerpt": "The Annual Christmas Luncheon is the BABC's flagship social event and a real highlight of the city's holiday scene.",
-    "chamber": "BABC",
-    "url": "https://babc.chambermaster.com/events/details/babc-63rd-annual-christmas-luncheon-5148",
-    "source": "Website"
-  },
-  {
     "date": "2026-12-13",
     "date_display": "Sun, Dec 13, 2026",
     "title": "Glögg Mingle",
@@ -99,6 +54,24 @@
     "source": "Website"
   },
   {
+    "date": "2027-01-14",
+    "date_display": "Thu, Jan 14, 2027",
+    "title": "Networking “Galette” 2027",
+    "excerpt": "Networking First Citizen Innovation Banking · San Francisco Come reconnect after the holidays and celebrate a favorite French tradition, the Galette des Rois (Ki",
+    "chamber": "FACC",
+    "url": "https://www.facccalifornia.com/events/events-calendar/e/event/networking-galette-2027.html",
+    "source": "Website"
+  },
+  {
+    "date": "2027-01-20",
+    "date_display": "Wed, Jan 20, 2027",
+    "title": "European New Year's Celebration 2027",
+    "excerpt": "Networking San Francisco, exact location tbc Come and toast to the new year with European expats, entrepreneurs and professionals involved in cross-border business!",
+    "chamber": "FACC",
+    "url": "https://www.facccalifornia.com/events/events-calendar/e/event/european-new-years-celebration-2027.html",
+    "source": "Website"
+  },
+  {
     "date": "2027-04-01",
     "date_display": "Thu, Apr 1, 2027",
     "title": "Silicon Valley AI Immersion – Supply Chain Management, Procurement & Logistics",
@@ -114,6 +87,15 @@
     "excerpt": "Fair & Exhibition Lycée français de San Francisco · San Francisco Showcase your French flavors at the French Gastronomy Festival!",
     "chamber": "FACC",
     "url": "https://www.facccalifornia.com/events/events-calendar/e/event/french-gastronomy-festival-2027.html",
+    "source": "Website"
+  },
+  {
+    "date": "2027-11-18",
+    "date_display": "Thu, Nov 18, 2027",
+    "title": "La Soirée 2027",
+    "excerpt": "Gala and evenings San Francisco SAVE THE DATE for the 45th edition of our fundraiser gala La Soirée",
+    "chamber": "FACC",
+    "url": "https://www.facccalifornia.com/events/events-calendar/e/event/la-soiree-2027.html",
     "source": "Website"
   }
 ]
