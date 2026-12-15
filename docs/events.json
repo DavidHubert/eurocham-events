@@ -1,50 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "date_display": "Mon, Dec 7, 2026",
-    "title": "Young Slovak PRO: Virtual Mentorship Program Launch",
-    "excerpt": "",
-    "chamber": "Slovak Pro",
-    "url": "https://luma.com/slovakpromentorshiplaunch",
-    "source": "Website"
-  },
-  {
-    "date": "2026-12-08",
-    "date_display": "Tue, Dec 8, 2026",
-    "title": "Holiday Party at German Hub",
-    "excerpt": "San Francisco AHK EVENT",
-    "chamber": "GACC West",
-    "url": "https://www.gaccwest.com/us/events?event_hub_filter%5Bcategory%5D=7&event_hub_filter%5ByearFilter%5D=all",
-    "source": "Website"
-  },
-  {
-    "date": "2026-12-08",
-    "date_display": "Tue, Dec 8, 2026",
-    "title": "Holiday Dinner & Fundraiser",
-    "excerpt": "Matterhorn Restaurant and Bakery - 2323 Van Ness Avenue, San Francisco, CA 94109",
-    "chamber": "Swiss-American Chamber",
-    "url": "https://www.eventbrite.com/e/holiday-dinner-fundraiser-tickets-2002748851728",
-    "source": "Website"
-  },
-  {
-    "date": "2026-12-09",
-    "date_display": "Wed, Dec 9, 2026",
-    "title": "Company visit & Fireside chat: ALSO",
-    "excerpt": "Committee · ALSO · Palo Alto Born out of Rivian. Reimagining the future of urban mobilit",
-    "chamber": "FACC",
-    "url": "https://www.facccalifornia.com/events/events-calendar/e/event/company-visit-fireside-chat-also.html",
-    "source": "Website"
-  },
-  {
-    "date": "2026-12-13",
-    "date_display": "Sun, Dec 13, 2026",
-    "title": "Glögg Mingle",
-    "excerpt": "",
-    "chamber": "SACC-SF/SV",
-    "url": "https://luma.com/cvh843z5",
-    "source": "Website"
-  },
-  {
     "date": "2026-12-16",
     "date_display": "Wed, Dec 16, 2026",
     "title": "An insider’s perspective on the future of wine",
@@ -63,12 +18,21 @@
     "source": "Website"
   },
   {
-    "date": "2027-01-20",
-    "date_display": "Wed, Jan 20, 2027",
+    "date": "2027-01-19",
+    "date_display": "Tue, Jan 19, 2027",
     "title": "European New Year's Celebration 2027",
     "excerpt": "Networking San Francisco, exact location tbc Come and toast to the new year with European expats, entrepreneurs and professionals involved in cross-border business!",
     "chamber": "FACC",
     "url": "https://www.facccalifornia.com/events/events-calendar/e/event/european-new-years-celebration-2027.html",
+    "source": "Website"
+  },
+  {
+    "date": "2027-01-19",
+    "date_display": "Tue, Jan 19, 2027",
+    "title": "European New Year Celebration",
+    "excerpt": "532 Market Street, San Francisco, CA 94104",
+    "chamber": "Slovak Pro",
+    "url": "https://luma.com/https://www.eventbrite.com/e/european-new-year-celebration-tickets-2006111713137",
     "source": "Website"
   },
   {
